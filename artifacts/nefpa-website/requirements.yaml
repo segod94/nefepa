@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For bold entrance animations and scroll effects"
+  "lucide-react": "For beautiful crisp UI icons"
+
+images:
+  - path: "artifacts/nefpa-website/public/images/hero-bg.png"
+    description: "Abstract powerful dark crimson and black gradient background with a subtle gritty texture, conveying political strength and bold leadership"
+    aspect_ratio: "16:9"
+  - path: "artifacts/nefpa-website/public/images/logo.png"
+    description: "Minimalist modern political party logo for a feminist movement, clean solid crimson red icon on a completely transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a static, frontend-only site for a political party. No backend hooks needed.
+  - Using framer-motion heavily for impact.
+  - Relying on CSS scroll-behavior for smooth anchor navigation.
